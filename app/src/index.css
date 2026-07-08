@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 4%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 53%;
+    --accent: 0 0% 12%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 0 0% 100%;
+    --radius: 0.75rem;
+  }
+
+  body {
+    @apply bg-[#0a0a0a] text-white;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+@layer components {
+  .font-space {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  .font-inter {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer base {
+  @keyframes drift1 {
+    0% { transform: translate(20vw, 20vh); }
+    33% { transform: translate(80vw, 80vh); }
+    66% { transform: translate(50vw, 30vh); }
+    100% { transform: translate(20vw, 20vh); }
+  }
+
+  @keyframes drift2 {
+    0% { transform: translate(80vw, 20vh); }
+    50% { transform: translate(10vw, 60vh); }
+    100% { transform: translate(80vw, 20vh); }
+  }
+
+  @keyframes drift3 {
+    0% { transform: translate(50vw, 80vh); }
+    50% { transform: translate(30vw, 10vh); }
+    100% { transform: translate(50vw, 80vh); }
+  }
+}
